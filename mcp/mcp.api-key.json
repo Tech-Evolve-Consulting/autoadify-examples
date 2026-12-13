@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "autoadify": {
+      "url": "https://mcp.autoadify.com/mcp",
+      "headers": { "Authorization": "Bearer YOUR_KEY" }
+    }
+  }
+}
